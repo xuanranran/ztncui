@@ -31,7 +31,7 @@ jobs:
           node-version: '24'
           cache: npm
           cache-dependency-path: console/web/package-lock.json
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         with:
           go-version-file: console/go.mod
           cache-dependency-path: console/go.sum
